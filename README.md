@@ -35,7 +35,7 @@ Specialized repositories focused on key environmental monitoring products. *(Com
 |---|---|
 | [**Secondary Vegetation and Vegetation Loss**](https://github.com/mapbiomas/colombia-sec-vegetation-veg-loss) | Annual mapping of secondary vegetation regrowth and native vegetation loss. |
 | [**Fire**](https://github.com/mapbiomas/colombia-fire) | Annual fire scar mapping across the Colombian territory. |
-| [**Water**](https://github.com/mapbiomas/colombia-water) | Surface water dynamics monitoring on a monthly and annual basis. |
+| [**Water**](https://github.com/mapbiomas/colombia-water-collection-4) | Surface water dynamics monitoring on a monthly and annual basis. |
 | [**Degradation**](https://github.com/mapbiomas/colombia-degradation) | Native vegetation degradation metrics (1985–2024) derived from LULC Collection 4: edge effect, patch size, morphology (MSPA), isolation, and secondary vegetation age. |
 
 
