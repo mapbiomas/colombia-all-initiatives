@@ -14,7 +14,7 @@ MapBiomas Colombia is an initiative that monitors land use and land cover change
 |---|---|
 | [**Coverage — Collection 3**](https://github.com/mapbiomas/colombia-collection-3) | Scripts for classifying land use and land cover across Colombia. Uses Google Earth Engine to apply the official MapBiomas mapping methodology across all biomes and regions. |
 
-### 🌿 Cross-Cutting Themes (Collection 3)
+### 🌿 Cross-Cutting Themes
 
 Cross-cutting themes are specialized classification workflows that target specific land use classes beyond the general LULC map:
 
