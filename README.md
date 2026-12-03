@@ -26,6 +26,7 @@ Cross-cutting themes are specialized classification workflows that target specif
 | Mining | [colombia-mining](https://github.com/mapbiomas/colombia-mining) |
 | Urban Area | [colombia-urban](https://github.com/mapbiomas/colombia-urban) |
 | Glacier | [colombia-glacier](https://github.com/mapbiomas/colombia-glacier) |
+| Agriculture | [colombia-agriculture](https://github.com/mapbiomas/colombia-agriculture) |
 
 ## 🌐 Other Products
 
@@ -36,7 +37,7 @@ Specialized repositories focused on key environmental monitoring products. *(Com
 | [**Secondary Vegetation and Vegetation Loss**](https://github.com/mapbiomas/colombia-sec-vegetation-veg-loss) | Annual mapping of secondary vegetation regrowth and native vegetation loss. |
 | [**Fire**](https://github.com/mapbiomas/colombia-fire) | Annual fire scar mapping across the Colombian territory. |
 | [**Water**](https://github.com/mapbiomas/colombia-water-collection-4) | Surface water dynamics monitoring on a monthly and annual basis. |
-| [**Degradation**](https://github.com/mapbiomas/colombia-degradation) | Native vegetation degradation metrics (1985–2024) derived from LULC Collection 4: edge effect, patch size, morphology (MSPA), isolation, and secondary vegetation age. |
+| [**Degradation**](https://github.com/mapbiomas/colombia-degradation) | Native vegetation degradation metrics (1985–2025) derived from LULC Collection 4: edge effect, patch size, morphology (MSPA), isolation, and secondary vegetation age. |
 
 
 ## 📊 Analysis
@@ -61,4 +62,4 @@ For more information about MapBiomas Colombia, visit [colombia.mapbiomas.org](ht
 
 ---
 
-*Last update: March 2026*
+*Last update: December 2026*
