@@ -27,6 +27,7 @@ Cross-cutting themes are specialized classification workflows that target specif
 | Urban Area | [colombia-urban](https://github.com/mapbiomas/colombia-urban) |
 | Glacier | [colombia-glacier](https://github.com/mapbiomas/colombia-glacier) |
 | Agriculture | [colombia-agriculture](https://github.com/mapbiomas/colombia-agriculture) |
+| Pasture | [colombia-pasture](https://github.com/mapbiomas/colombia-pasture) |
 
 ## 🌐 Other Products
 
