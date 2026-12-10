@@ -6,13 +6,14 @@
 
 # 🇨🇴 MapBiomas Colombia – Resources and Tools
 
-MapBiomas Colombia is an initiative that monitors land use and land cover changes across the national territory through annual multitemporal mapping. It helps identify pressures on ecosystems and the expansion of human-modified areas. To generate annual maps, the project relies on a network of experts and tools such as Google Earth Engine. Collection 3 covers the entire Colombian territory and includes a set of cross-cutting themes that map specific ecosystems and land uses at a detailed level.
+MapBiomas Colombia is an initiative that monitors land use and land cover changes across the national territory through annual multitemporal mapping. It helps identify pressures on ecosystems and the expansion of human-modified areas. To generate annual maps, the project relies on a network of experts and tools such as Google Earth Engine. Collections 3 and 4 cover the entire Colombian territory and include a set of cross-cutting themes that map specific ecosystems and land uses at a detailed level.
 
 ## 📂 Available Repositories
 
 | Repository | Description |
 |---|---|
 | [**Coverage — Collection 3**](https://github.com/mapbiomas/colombia-collection-3) | Scripts for classifying land use and land cover across Colombia. Uses Google Earth Engine to apply the official MapBiomas mapping methodology across all biomes and regions. |
+| [**Coverage — Collection 4**](https://github.com/mapbiomas/colombia-collection-4) | Scripts for the Collection 4 classification, from stable pixels and Random Forest classification to the post-classification filters and the national integration. |
 
 ### 🌿 Cross-Cutting Themes
 
