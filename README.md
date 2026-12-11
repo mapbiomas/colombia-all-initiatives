@@ -32,7 +32,7 @@ Cross-cutting themes are specialized classification workflows that target specif
 
 ## 🌐 Other Products
 
-Specialized repositories focused on key environmental monitoring products. *(Coming soon)*
+Specialized repositories focused on key environmental monitoring products.
 
 | Repository | Description |
 |---|---|
